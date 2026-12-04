@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "com.ebonyhtx.douyin-interest-card",
+  "name": "抖音兴趣卡",
+  "version": "0.1.0",
+  "kind": "mcp",
+  "description": "在 NIBI-GO 里用自然语言创建、编辑、同步和预览抖音兴趣卡。封装抖音开放平台官方 @open-dy/interest-card-cli；首次使用时由插件安装官方 CLI，登录走创作者中心链接授权。",
+  "license": "MIT",
+  "homepage": "https://github.com/Ebonyhtx/nibi-douyin-interest-card",
+  "source": "https://github.com/Ebonyhtx/nibi-douyin-interest-card",
+  "contact": "https://github.com/Ebonyhtx/nibi-douyin-interest-card/issues",
+  "publisher": {
+    "name": "Ebonyhtx",
+    "github": "Ebonyhtx"
+  },
+  "caps": ["mcp.v1", "slots.v1", "view.v1", "effects.v1"],
+  "runtime": "node",
+  "package": {
+    "format": "zip",
+    "file": "packages/com.ebonyhtx.douyin-interest-card-0.1.0.zip",
+    "sha256": "6cf053ce7350055a9dee3a1c50a82aa7fdd2a857b3bf16466b670a76e9cf143e",
+    "size": 30490
+  }
+}
