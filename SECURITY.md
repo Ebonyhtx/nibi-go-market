@@ -2,11 +2,14 @@
 
 ## 报告问题
 
-请不要为安全问题开公开 issue。请发送邮件到 **contact@nibistudio.cn**，说明：
+请不要为安全问题开公开 issue。请通过 GitHub 私密漏洞报告通道提交：
+
+- https://github.com/Ebonyhtx/nibi-go-market/security/advisories/new （仓库 **Security → Report a vulnerability**）
+
+请在报告中说明：
 
 - 受影响的仓库与文件/条目（`index.json`、某个插件包等）；
-- 影响与复现步骤（不要附上真实凭据）；
-- 如需加密，请先邮件说明，我们会给出公钥。
+- 影响与复现步骤（不要附上真实凭据）。
 
 我们会在确认后尽快回复，并在修复后与你确认公开说明的口径。
 
@@ -20,4 +23,4 @@
 - 门禁（CI）可被绕过，或静态扫描规则存在可稳定绕过的盲区；
 - 插件 id 归属绑定可被其他 GitHub 账号接管。
 
-插件运行时的权限边界由 NIBI-GO 客户端负责，相关漏洞请按 NIBI-GO 仓的 `SECURITY.md` 报告。
+插件运行时的权限边界由 [NIBI-GO](https://github.com/Ebonyhtx/nibi-go) 客户端负责，相关漏洞请按 [NIBI-GO 仓的 `SECURITY.md`](https://github.com/Ebonyhtx/nibi-go/blob/main/SECURITY.md) 报告。
