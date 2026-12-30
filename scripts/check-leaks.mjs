@@ -9,6 +9,7 @@ import path from "node:path";
 const ROOT = path.resolve(import.meta.dirname, "..");
 
 const ALLOWED = [
+  /^AGENTS\.md$/,
   /^README\.md$/,
   /^README\.en\.md$/,
   /^LICENSE$/,
@@ -79,6 +80,7 @@ const RULES = [
     name: "unpinned action",
     re: /^\s*-?\s*uses:\s+(?!\.\/|docker:\/\/)[^\s#]+@(?![0-9a-f]{40}(?:\s|$))/,
   },
+  { name: "retired centralized domain", re: /\bnibistudio\.(?:cn|top)\b/i },
 ];
 
 // 本脚本自身含规则字面量，跳过内容扫描（与 NIBI-GO 的 check-public-repo 同款处理）。
